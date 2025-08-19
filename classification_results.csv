@@ -1,0 +1,4 @@
+filename,file_type,classification,reason,file_path
+confidential_report.txt,.txt,Sensitive,Found 7 sensitive keywords,documents\confidential_report.txt
+press_release.txt,.txt,Public,Found 7 public keywords,documents\press_release.txt
+team_meeting.txt,.txt,Internal,Found 10 internal keywords,documents\team_meeting.txt
