@@ -1,6 +1,6 @@
 import os
 import pandas as pd
-import PyPDF2
+from pypdf import PdfReader
 from docx import Document
 import re
 from collections import Counter
@@ -29,7 +29,7 @@ class DocumentClassifier:
         """Extract text content from PDF files"""
         try:
             with open(file_path, 'rb') as file:
-                reader = PyPDF2.PdfReader(file)
+                reader = PdfReader(file)
                 text = ""
                 for page in reader.pages:
                     text += page.extract_text()

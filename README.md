@@ -42,9 +42,17 @@ Processed: press_release.txt -> Public
 Processed: team_meeting.txt -> Internal
 ```
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+The tests cover the keyword rules, their order, text extraction from TXT, PDF, and DOCX files, unreadable files, and the CSV output. GitHub Actions runs them on every pull request.
+
 ## Limitations
 
 - Keywords are matched as plain text, so "private garden" counts as sensitive.
 - Accuracy has not been measured on real documents.
 - Legacy `.doc` files are listed as supported in the code, but the Word library reads only `.docx`, so they are reported as Unknown.
-- There are no automated tests.
